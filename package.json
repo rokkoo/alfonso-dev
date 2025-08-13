@@ -1,9 +1,8 @@
 {
-  "name": "aldev",
-  "private": true,
+  "name": "alfonsoo.github.io",
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://alfonso.github.io/aldev",
+  "homepage": "https://alfonsoo.github.io",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
